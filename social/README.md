@@ -61,12 +61,12 @@ Every one is built from scratch in our studio in Amman, for the room it will liv
 
 ---
 
-# Grid from the new footage (posts 5–28), checkpoint
+# Grid from the new footage (posts 5–28)
 
-This matches the published grid (version 8): per-clip white balance, neutral dark background, music chosen from the clips the owner sent. A lighter colour pass is being tested on No. 01 and No. 18 and will replace these files once approved.
+Approved final look: a light grade that keeps each plant's real colours and pushes only the background dark (colourless areas are darkened; whites and silvers are protected). One post a day: see `CALENDAR.md` for the day, file, caption and the song and starting second for each Reel.
 
-- `reels/`: clean 1080×1920 Reels, **no audio**. Add the song inside Instagram at the second listed in the grid page.
-- `posts/`: 1080×1350 covers, the cuttings carousel (`cut-1…5`, original colours) and the two jars (`post-jars.jpg`, original colours).
-- `grade/ViraHaus-TrueColour.cube`: LUT of the colour grade; `grade/ffmpeg-grade.txt` and `grade/white-balance-per-clip.txt`: the exact settings.
+- `reels/`: clean 1080×1920 Reels, **no audio**. Add the song inside Instagram.
+- `posts/`: 1080×1350 covers, the cuttings carousel (`cut-1…5`) and the two jars (`post-jars.jpg`), both in original colours.
+- `grade/`: the grade settings (`light-grade.sh`, `background-mask.txt`, `ffmpeg-grade.txt`, `white-balance-per-clip.txt`) and a LUT (`ViraHaus-TrueColour.cube`).
 
-Confirmed names: No. 01 Begonia 'Furia', No. 02 Begonia brevirimosa, No. 03 Begonia maculata 'Pink Variegated', No. 04 Labisia 'Turtle Back', No. 16 Begonia listada, No. 18 Persian shield (Strobilanthes dyerianus), No. 19 Cryptanthus 'Pink Starlite'. The rest are working names.
+Confirmed names: No. 01 Begonia 'Furia', 02 Begonia brevirimosa, 03 Begonia maculata 'Pink Variegated', 04 Labisia 'Turtle Back', 05 Labisia pumila 'Electric Pink', 06 Begonia amphioxus, 08 Begonia 'Don Miller', 10 Piper argyrites 'Silver', 12 Queen Anthurium (Anthurium warocqueanum), 13 Sonerila 'White Spotted', 14 Begonia 'Botanicaz 13', 16 Begonia listada, 18 Persian shield (Strobilanthes dyerianus), 19 Cryptanthus 'Pink Starlite'. Working names: 07, 09, 11, 15, 17.
