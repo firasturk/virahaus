@@ -11,7 +11,7 @@ Day 0 is launch day. Upload the clean Reel from `reels/` (no sound), then add th
 | +3 | 5 | The Collection | Reel | `reels/montage.mp4` | clip 8 from 0:07.7 |
 | +4 | 6 | No. 01 — Begonia 'Furia' | Reel | `reels/n01.mp4` | clip 1 from 0:00.0 |
 | +5 | 7 | Cuttings | Carousel | `posts/cut-1.jpg` | — |
-| +6 | 8 | No. 02 — Begonia brevirimosa | Reel | `reels/n02.mp4` | clip 5 from 0:00.2 |
+| +6 | 8 | No. 02 — Begonia julau | Reel | `reels/n02.mp4` | clip 5 from 0:00.2 |
 | +7 | 9 | Studio | Reel | `reels/studio.mp4` | clip 2 from 0:03.5 |
 | +8 | 10 | No. 03 — Begonia maculata 'Pink Variegated' | Reel | `reels/n03.mp4` | clip 7 from 0:00.0 |
 | +9 | 11 | Terrariums | Post | `posts/post-jars.jpg` | — |
@@ -21,13 +21,13 @@ Day 0 is launch day. Upload the clean Reel from `reels/` (no sound), then add th
 | +13 | 15 | No. 06 — Begonia amphioxus | Reel | `reels/n06.mp4` | clip 3 from 0:00.1 |
 | +14 | 16 | No. 07 — Midnight dots | Reel | `reels/n07.mp4` | clip 5 from 0:02.7 |
 | +15 | 17 | No. 08 — Begonia 'Don Miller' | Reel | `reels/n08.mp4` | clip 2 from 0:07.9 |
-| +16 | 18 | No. 09 — Amber spots | Reel | `reels/n09.mp4` | clip 8 from 0:08.6 |
+| +16 | 18 | No. 09 — Begonia maculata | Reel | `reels/n09.mp4` | clip 8 from 0:08.6 |
 | +17 | 19 | No. 10 — Piper argyrites 'Silver' | Reel | `reels/n10.mp4` | clip 1 from 0:00.0 |
 | +18 | 20 | No. 11 — Shadow heart | Reel | `reels/n11.mp4` | clip 9 from 0:08.1 |
 | +19 | 21 | No. 12 — Queen Anthurium | Reel | `reels/n12.mp4` | clip 8 from 0:03.8 |
 | +20 | 22 | No. 13 — Sonerila 'White Spotted' | Reel | `reels/n13.mp4` | clip 2 from 0:10.1 |
 | +21 | 23 | No. 14 — Begonia 'Botanicaz 13' | Reel | `reels/n14.mp4` | clip 4 from 0:11.1 |
-| +22 | 24 | No. 15 — Silver frost | Reel | `reels/n15.mp4` | clip 9 from 0:05.6 |
+| +22 | 24 | No. 15 — Begonia 'Snow White Dark' | Reel | `reels/n15.mp4` | clip 9 from 0:05.6 |
 | +23 | 25 | No. 16 — Begonia listada | Reel | `reels/n16.mp4` | clip 3 from 0:01.2 |
 | +24 | 26 | No. 17 — Velvet heart | Reel | `reels/n17.mp4` | clip 5 from 0:01.0 |
 | +25 | 27 | No. 18 — Persian shield | Reel | `reels/n18.mp4` | clip 7 from 0:00.0 |
@@ -105,15 +105,15 @@ Every jar and vivarium starts like this: a cutting in the palm. Swipe through fo
 
 #cuttings #terrarium #handmade
 
-### #8 — No. 02 — Begonia brevirimosa
+### #8 — No. 02 — Begonia julau
 
-No. 02 — Begonia brevirimosa.
+No. 02 — Begonia julau.
 
-Metallic pink bands on a dark olive leaf.
+Bold pink bands on a dark leaf, from the forests of Borneo.
 
 Part of The Collection, grown in our studio in Amman. DM to reserve.
 
-#begoniabrevirimosa #begonia #rareplants #amman
+#begoniajulau #begonia #rareplants #amman
 
 ### #9 — Studio
 
@@ -199,15 +199,15 @@ Part of The Collection, grown in our studio in Amman. DM to reserve.
 
 #begoniadonmiller #begonia #rareplants #amman
 
-### #18 — No. 09 — Amber spots
+### #18 — No. 09 — Begonia maculata
 
-No. 09 — Amber spots.
+No. 09 — Begonia maculata.
 
-Orange and gold, covered in pale spots.
+Long leaves covered in silver spots, with red undersides.
 
 Part of The Collection, grown in our studio in Amman. DM to reserve.
 
-#begonia #rareplants #plantcollector #amman
+#begoniamaculata #begonia #rareplants #amman
 
 ### #19 — No. 10 — Piper argyrites 'Silver'
 
@@ -259,15 +259,15 @@ Part of The Collection, grown in our studio in Amman. DM to reserve.
 
 #begonia #darthvaderiana #rarebegonia #amman
 
-### #24 — No. 15 — Silver frost
+### #24 — No. 15 — Begonia 'Snow White Dark'
 
-No. 15 — Silver frost.
+No. 15 — Begonia 'Snow White Dark'.
 
-Silver leaves traced in green, with a red flower spike.
+Silver-white leaves traced in dark green, with a red flower spike.
 
 Part of The Collection, grown in our studio in Amman. DM to reserve.
 
-#begonia #rareplants #plantcollector #amman
+#begonia #snowwhite #rarebegonia #amman
 
 ### #25 — No. 16 — Begonia listada
 
