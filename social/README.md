@@ -61,25 +61,12 @@ Every one is built from scratch in our studio in Amman, for the room it will liv
 
 ---
 
-# New footage: ten more posts (5–14)
+# Grid from the new footage (posts 5–28), checkpoint
 
-All clips use one colour grade, **ViraHaus Rainforest v2** (neutral black background, strong contrast, no yellow cast). The cuttings carousel (7) and the two jars (11) keep their original colours.
-- `grade/ViraHaus-Rainforest.cube`: a 64³ LUT for CapCut, Lightroom, Premiere or DaVinci (colour only).
-- `grade/ffmpeg-grade.txt`: the full ffmpeg chain (colour, glow, vignette, grain).
+This matches the published grid (version 8): per-clip white balance, neutral dark background, music chosen from the clips the owner sent. A lighter colour pass is being tested on No. 01 and No. 18 and will replace these files once approved.
 
-Reels in `reels/` are 1080×1920, 30 fps, **no audio**: add the music inside Instagram. Covers in `posts/` are 1080×1350.
+- `reels/`: clean 1080×1920 Reels, **no audio**. Add the song inside Instagram at the second listed in the grid page.
+- `posts/`: 1080×1350 covers, the cuttings carousel (`cut-1…5`, original colours) and the two jars (`post-jars.jpg`, original colours).
+- `grade/ViraHaus-TrueColour.cube`: LUT of the colour grade; `grade/ffmpeg-grade.txt` and `grade/white-balance-per-clip.txt`: the exact settings.
 
-| Order | When | Post | Format | Files |
-| --- | --- | --- | --- | --- |
-| 5 | Day +8 | The Collection | Reel 13 s | `reels/montage.mp4`, cover `posts/cover-montage.jpg` |
-| 6 | Day +10 | No. 01 — Polka (slow motion) | Reel 9 s | `reels/n01.mp4`, `posts/cover-n01.jpg` |
-| 7 | Day +12 | Small cuttings, big jungles | Carousel (5) | `posts/cut-1.jpg` … `cut-5.jpg` |
-| 8 | Day +14 | No. 02 — Candy stripe | Reel 9 s | `reels/n02.mp4`, `posts/cover-n02.jpg` |
-| 9 | Day +16 | Welcome to the studio | Reel 9.5 s | `reels/studio.mp4`, `posts/cover-studio.jpg` |
-| 10 | Day +18 | No. 03 — Blush | Reel 9 s | `reels/n03.mp4`, `posts/cover-n03.jpg` |
-| 11 | Day +20 | Two jars. Two worlds. | Post | `posts/post-jars.jpg` |
-| 12 | Day +22 | No. 04 — Golden veins | Reel 9 s | `reels/n04.mp4`, `posts/cover-n04.jpg` |
-| 13 | Day +24 | Placed by hand (planting day) | Reel 11 s | `reels/planting.mp4`, `posts/cover-planting.jpg` |
-| 14 | Day +26 | No. 05 — Velvet ember | Reel 8.5 s | `reels/n05.mp4`, `posts/cover-n05.jpg` |
-
-Plant names (Polka, Candy stripe, Blush, Golden veins, Velvet ember) are working names until the species names are confirmed.
+Confirmed names: No. 01 Begonia 'Furia', No. 02 Begonia brevirimosa, No. 03 Begonia maculata 'Pink Variegated', No. 04 Labisia 'Turtle Back', No. 16 Begonia listada, No. 18 Persian shield (Strobilanthes dyerianus), No. 19 Cryptanthus 'Pink Starlite'. The rest are working names.
