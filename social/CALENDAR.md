@@ -19,17 +19,17 @@ Day 0 is launch day. Upload the clean Reel from `reels/` (no sound), then add th
 | +11 | 13 | Planting day | Reel | `reels/planting.mp4` | clip 4 from 0:01.8 |
 | +12 | 14 | No. 05 — Labisia pumila 'Electric Pink' | Reel | `reels/n05.mp4` | clip 4 from 0:08.2 |
 | +13 | 15 | No. 06 — Begonia amphioxus | Reel | `reels/n06.mp4` | clip 3 from 0:00.1 |
-| +14 | 16 | No. 07 — Midnight dots | Reel | `reels/n07.mp4` | clip 5 from 0:02.7 |
+| +14 | 16 | No. 07 — Begonia rex 'Bostella' | Reel | `reels/n07.mp4` | clip 5 from 0:02.7 |
 | +15 | 17 | No. 08 — Begonia 'Don Miller' | Reel | `reels/n08.mp4` | clip 2 from 0:07.9 |
 | +16 | 18 | No. 09 — Begonia maculata | Reel | `reels/n09.mp4` | clip 8 from 0:08.6 |
 | +17 | 19 | No. 10 — Piper argyrites 'Silver' | Reel | `reels/n10.mp4` | clip 1 from 0:00.0 |
-| +18 | 20 | No. 11 — Shadow heart | Reel | `reels/n11.mp4` | clip 9 from 0:08.1 |
+| +18 | 20 | No. 11 — Philodendron brandtianum | Reel | `reels/n11.mp4` | clip 9 from 0:08.1 |
 | +19 | 21 | No. 12 — Queen Anthurium | Reel | `reels/n12.mp4` | clip 8 from 0:03.8 |
 | +20 | 22 | No. 13 — Sonerila 'White Spotted' | Reel | `reels/n13.mp4` | clip 2 from 0:10.1 |
 | +21 | 23 | No. 14 — Begonia 'Botanicaz 13' | Reel | `reels/n14.mp4` | clip 4 from 0:11.1 |
 | +22 | 24 | No. 15 — Begonia 'Snow White Dark' | Reel | `reels/n15.mp4` | clip 9 from 0:05.6 |
 | +23 | 25 | No. 16 — Begonia listada | Reel | `reels/n16.mp4` | clip 3 from 0:01.2 |
-| +24 | 26 | No. 17 — Velvet heart | Reel | `reels/n17.mp4` | clip 5 from 0:01.0 |
+| +24 | 26 | No. 17 — Begonia burkillii 'Silver Edge' | Reel | `reels/n17.mp4` | clip 5 from 0:01.0 |
 | +25 | 27 | No. 18 — Persian shield | Reel | `reels/n18.mp4` | clip 7 from 0:00.0 |
 | +26 | 28 | No. 19 — Cryptanthus 'Pink Starlite' | Reel | `reels/n19.mp4` | clip 8 from 0:00.0 |
 
@@ -179,15 +179,15 @@ Part of The Collection, grown in our studio in Amman. DM to reserve.
 
 #begoniaamphioxus #begonia #rareplants #amman
 
-### #16 — No. 07 — Midnight dots
+### #16 — No. 07 — Begonia rex 'Bostella'
 
-No. 07 — Midnight dots.
+No. 07 — Begonia rex 'Bostella'.
 
-Dark, round leaves dusted with silver.
+A rex begonia with leaves flecked in silver, pink and burgundy, from a dark centre to a dark edge.
 
 Part of The Collection, grown in our studio in Amman. DM to reserve.
 
-#begonia #rareplants #plantcollector #amman
+#begoniarex #rexbegonia #begonia #amman
 
 ### #17 — No. 08 — Begonia 'Don Miller'
 
@@ -219,15 +219,15 @@ Part of The Collection, grown in our studio in Amman. DM to reserve.
 
 #piperargyrites #piper #rareplants #amman
 
-### #20 — No. 11 — Shadow heart
+### #20 — No. 11 — Philodendron brandtianum
 
-No. 11 — Shadow heart.
+No. 11 — Philodendron brandtianum.
 
-Deep green hearts that glow when the sun hits them.
+The silver-leaf philodendron: olive-green hearts painted with silver between the veins.
 
 Part of The Collection, grown in our studio in Amman. DM to reserve.
 
-#rareplants #foliage #plantcollector #amman
+#philodendronbrandtianum #philodendron #rareplants #amman
 
 ### #21 — No. 12 — Queen Anthurium
 
@@ -279,11 +279,11 @@ Part of The Collection, grown in our studio in Amman. DM to reserve.
 
 #begonialistada #begonia #rareplants #amman
 
-### #26 — No. 17 — Velvet heart
+### #26 — No. 17 — Begonia burkillii 'Silver Edge'
 
-No. 17 — Velvet heart.
+No. 17 — Begonia burkillii 'Silver Edge'.
 
-Velvet hearts with a pale edge.
+Begonia burkillii 'Silver Edge's with a pale edge.
 
 Part of The Collection, grown in our studio in Amman. DM to reserve.
 
