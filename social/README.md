@@ -61,9 +61,9 @@ Every one is built from scratch in our studio in Amman, for the room it will liv
 
 ---
 
-# New footage: eleven more posts (5–15)
+# New footage: ten more posts (5–14)
 
-All clips and photos use one colour grade, **ViraHaus Rainforest**:
+All clips use one colour grade, **ViraHaus Rainforest v2** (neutral black background, strong contrast, no yellow cast). The cuttings carousel (7) and the two jars (11) keep their original colours.
 - `grade/ViraHaus-Rainforest.cube`: a 64³ LUT for CapCut, Lightroom, Premiere or DaVinci (colour only).
 - `grade/ffmpeg-grade.txt`: the full ffmpeg chain (colour, glow, vignette, grain).
 
@@ -81,6 +81,5 @@ Reels in `reels/` are 1080×1920, 30 fps, **no audio**: add the music inside Ins
 | 12 | Day +22 | No. 04 — Golden veins | Reel 9 s | `reels/n04.mp4`, `posts/cover-n04.jpg` |
 | 13 | Day +24 | Placed by hand (planting day) | Reel 11 s | `reels/planting.mp4`, `posts/cover-planting.jpg` |
 | 14 | Day +26 | No. 05 — Velvet ember | Reel 8.5 s | `reels/n05.mp4`, `posts/cover-n05.jpg` |
-| 15 | Day +28 | The Collection — index | Post | `posts/post-index.jpg` |
 
 Plant names (Polka, Candy stripe, Blush, Golden veins, Velvet ember) are working names until the species names are confirmed.
