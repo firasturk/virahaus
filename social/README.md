@@ -58,3 +58,29 @@ Behind the glass: how a vivarium is born.
 Every one is built from scratch in our studio in Amman, for the room it will live in. Swipe through the build.
 
 #behindthescenes #process #handmade
+
+---
+
+# New footage: eleven more posts (5–15)
+
+All clips and photos use one colour grade, **ViraHaus Rainforest**:
+- `grade/ViraHaus-Rainforest.cube`: a 64³ LUT for CapCut, Lightroom, Premiere or DaVinci (colour only).
+- `grade/ffmpeg-grade.txt`: the full ffmpeg chain (colour, glow, vignette, grain).
+
+Reels in `reels/` are 1080×1920, 30 fps, **no audio**: add the music inside Instagram. Covers in `posts/` are 1080×1350.
+
+| Order | When | Post | Format | Files |
+| --- | --- | --- | --- | --- |
+| 5 | Day +8 | The Collection | Reel 13 s | `reels/montage.mp4`, cover `posts/cover-montage.jpg` |
+| 6 | Day +10 | No. 01 — Polka (slow motion) | Reel 9 s | `reels/n01.mp4`, `posts/cover-n01.jpg` |
+| 7 | Day +12 | Small cuttings, big jungles | Carousel (5) | `posts/cut-1.jpg` … `cut-5.jpg` |
+| 8 | Day +14 | No. 02 — Candy stripe | Reel 9 s | `reels/n02.mp4`, `posts/cover-n02.jpg` |
+| 9 | Day +16 | Welcome to the studio | Reel 9.5 s | `reels/studio.mp4`, `posts/cover-studio.jpg` |
+| 10 | Day +18 | No. 03 — Blush | Reel 9 s | `reels/n03.mp4`, `posts/cover-n03.jpg` |
+| 11 | Day +20 | Two jars. Two worlds. | Post | `posts/post-jars.jpg` |
+| 12 | Day +22 | No. 04 — Golden veins | Reel 9 s | `reels/n04.mp4`, `posts/cover-n04.jpg` |
+| 13 | Day +24 | Placed by hand (planting day) | Reel 11 s | `reels/planting.mp4`, `posts/cover-planting.jpg` |
+| 14 | Day +26 | No. 05 — Velvet ember | Reel 8.5 s | `reels/n05.mp4`, `posts/cover-n05.jpg` |
+| 15 | Day +28 | The Collection — index | Post | `posts/post-index.jpg` |
+
+Plant names (Polka, Candy stripe, Blush, Golden veins, Velvet ember) are working names until the species names are confirmed.
