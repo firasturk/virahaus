@@ -2,14 +2,14 @@
 
 **Brand:** ViraHaus, Amman. Handmade sealed terrariums, made-to-order vivariums and rare plants. Website: virahaus.vercel.app. All content is in English.
 
-**Plan:** 28 posts, one a day. Post #1 (teaser) goes out the day before launch, and post #2 goes out on launch day. Firas sets the launch date.
+**Plan:** 28 posts, one a day, plus post #29 (a reply to comments about sphagnum moss), which goes out as soon as possible, out of order. Post #1 (teaser) goes out the day before launch, and post #2 goes out on launch day. Firas sets the launch date.
 
 ## Where everything is
 
 GitHub repo `firasturk/virahaus`, branch `claude/serene-fermat-rj91mq`, folder `social/`:
 
 - `CALENDAR.md` has the daily schedule table and the full caption and hashtags for every post. Copy the captions exactly.
-- `reels/` has the 22 finished Reels (1080×1920, 30 fps, **no sound**).
+- `reels/` has the 23 finished Reels (1080×1920, 30 fps, **no sound**).
 - `posts/` has the covers for every Reel (`cover-<id>.jpg`, 1080×1350) and the images for the single posts and carousels.
 - The post #2 Reel is in `public/media/build/new-project.mp4`.
 

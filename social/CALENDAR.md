@@ -32,6 +32,7 @@ Day 0 is launch day. Upload the clean Reel from `reels/` (no sound), then add th
 | +24 | 26 | No. 17 — Begonia burkillii 'Silver Edge' | Reel | `reels/n17.mp4` | clip 5 from 0:01.0 |
 | +25 | 27 | No. 18 — Persian shield | Reel | `reels/n18.mp4` | clip 7 from 0:00.0 |
 | +26 | 28 | No. 19 — Cryptanthus 'Pink Starlite' | Reel | `reels/n19.mp4` | clip 8 from 0:00.0 |
+| Any day | 29 | Why sphagnum (reply to comments) | Reel | `reels/sphagnum.mp4` | clip 2 from 0:03.5 |
 
 ## Captions
 
@@ -309,3 +310,14 @@ Part of The Collection, grown in our studio in Amman. DM to reserve.
 
 #cryptanthus #earthstar #bromeliad #amman
 
+### #29 — Why sphagnum (reply to comments)
+
+Post this one as soon as possible, out of order: it answers the comments asking why the plants come in sphagnum moss. Cover: `posts/cover-sphagnum.jpg`.
+
+Why sphagnum and not soil? Fair question.
+
+Sphagnum moss costs more than soil. We use it on purpose: the roots breathe, the water stays, nothing rots. Inspired by kokedama, the Japanese moss ball.
+
+Want soil? Put the ball in a pot and fill soil around it. Or keep it just as it is.
+
+#kokedama #sphagnummoss #rareplants #amman
