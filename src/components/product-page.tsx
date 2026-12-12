@@ -41,7 +41,7 @@ export default function ProductPage({ product, related, lang = "en" }: { product
   const extra = EXTRA[product.slug];
   const gallery = useRef<HTMLDivElement>(null);
 
-  const [shot, setShot] = useState(0);
+  const [shot, setShot] = useState(product.video ? -1 : 0);
   const [variant, setVariant] = useState(0);
   const [qty, setQty] = useState(1);
   const [led, setLed] = useState(false);
@@ -93,13 +93,25 @@ export default function ProductPage({ product, related, lang = "en" }: { product
             <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-sand">
               <AnimatePresence initial={false}>
                 <motion.div key={shot} className="absolute inset-0" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.45 }}>
-                  <Image src={product.images[shot]} alt={name} fill priority sizes="(min-width: 1024px) 55vw, 100vw" className="object-cover" />
+                  {shot < 0 && product.video ? (
+                    <video src={product.video} poster={product.images[0]} autoPlay muted loop playsInline aria-label={name} className="h-full w-full object-cover" />
+                  ) : (
+                    <Image src={product.images[Math.max(shot, 0)]} alt={name} fill priority sizes="(min-width: 1024px) 55vw, 100vw" className="object-cover" />
+                  )}
                 </motion.div>
               </AnimatePresence>
               <span className={`absolute start-4 top-4 rounded-full px-3 py-1 text-xs ${preorder ? "bg-ink text-sand" : "bg-white/90 text-ink"}`}>{preorder ? t.preorder(PREORDER_WEEKS) : t.readyNow}</span>
             </div>
-            {product.images.length > 1 && (
+            {product.images.length + (product.video ? 1 : 0) > 1 && (
               <div className="mt-3 flex gap-3 overflow-x-auto [scrollbar-width:none]">
+                {product.video && (
+                  <button type="button" onClick={() => setShot(-1)} aria-label={ar ? "الفيديو" : "Video"} aria-pressed={shot < 0} className={`relative h-20 w-16 shrink-0 overflow-hidden rounded-2xl bg-sand transition ${shot < 0 ? "ring-2 ring-ink" : "opacity-70 hover:opacity-100"}`}>
+                    <Image src={product.images[0]} alt="" fill sizes="64px" className="object-cover" />
+                    <span className="absolute inset-0 grid place-items-center bg-ink/25">
+                      <svg viewBox="0 0 16 16" className="h-5 w-5 text-white" fill="currentColor" aria-hidden><path d="M5 3.5v9l7.5-4.5z" /></svg>
+                    </span>
+                  </button>
+                )}
                 {product.images.map((src, i) => (
                   <button key={src} type="button" onClick={() => setShot(i)} aria-label={`${num(i + 1, lang)}`} aria-pressed={i === shot} className={`relative h-20 w-16 shrink-0 overflow-hidden rounded-2xl bg-sand transition ${i === shot ? "ring-2 ring-ink" : "opacity-70 hover:opacity-100"}`}>
                     <Image src={src} alt="" fill sizes="64px" className="object-cover" />

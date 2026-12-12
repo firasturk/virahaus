@@ -1,3 +1,5 @@
+import { COLLECTION_PLANTS, RAINFOREST } from "./collection";
+
 export type CategorySlug = "terrarium" | "vivarium" | "plants";
 
 export interface Category {
@@ -18,6 +20,8 @@ export interface Product {
   images: string[];
   variants: { name: string; options: { label: string; delta: number }[] };
   specs: { label: string; value: string }[];
+  /** A short silent clip of this exact piece, shown first in the gallery. */
+  video?: string;
   /** Built after the order is confirmed. Defaults to true for vivariums (the large tanks). */
   preorder?: boolean;
 }
@@ -54,7 +58,7 @@ export const categories: Category[] = [
   },
 ];
 
-export const products: Product[] = [
+const BASE: Product[] = [
   {
     slug: "ember-jar",
     name: "Ember Jar",
@@ -344,6 +348,15 @@ export const products: Product[] = [
       { label: "Water", value: "Let the top dry between waterings" },
     ],
   },
+];
+
+/* Real pieces first in each category: the rainforest vivarium, then the collection plants and cuttings. */
+export const products: Product[] = [
+  ...BASE.filter((p) => p.category !== "plants" && p.category !== "vivarium"),
+  RAINFOREST,
+  ...BASE.filter((p) => p.category === "vivarium"),
+  ...COLLECTION_PLANTS,
+  ...BASE.filter((p) => p.category === "plants"),
 ];
 
 export const getProduct = (slug: string) => products.find((p) => p.slug === slug);

@@ -7,6 +7,8 @@
  * Replace them with measured figures before the pages run as ads.
  */
 
+import { COLLECTION_EXTRA } from "./collection";
+
 export type Shape = "jar" | "cylinder" | "tank" | "cabinet" | "pot" | "air";
 
 /** Centimetres. w is the width (or diameter for round vessels), d the depth where it matters. */
@@ -269,6 +271,7 @@ export const EXTRA: Record<string, ProductExtra> = {
       specs: [plantCare.brightIndirect, plantCare.humHigh, plantCare.dryTop],
     },
   },
+  ...COLLECTION_EXTRA,
 };
 
 export const CATEGORY_AR: Record<string, string> = { terrarium: "تيراريوم", vivarium: "فيفاريوم", plants: "نباتات" };
