@@ -22,7 +22,7 @@ import styles from "./hero-banner.module.css";
  */
 const BARE_STILL = "/media/hero-bare.jpg";
 const LOGO = "/media/VIRA-HAUS-logo.png";
-const FEATURED = getProduct("ember-jar")!;
+const FEATURED = getProduct("rainforest-vivarium")!;
 
 const ALIVE_POSTER = "/media/hero-alive-poster.jpg";
 const ALIVE_WEBM = "/media/hero-alive.webm";

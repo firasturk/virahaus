@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { categories } from "@/data/products";
+import { activeCategories } from "@/data/products";
 import { CATEGORY_AR_PLURAL } from "@/data/products-extra";
 import { INSTAGRAM_URL, TIKTOK_URL, WHATSAPP_DISPLAY, whatsappUrl } from "@/lib/contact";
 import { XC } from "@/lib/extras-copy";
@@ -22,7 +22,7 @@ export default function SiteFooter({ lang }: { lang: Lang }) {
 
         <nav className="flex flex-col gap-2.5 text-sm">
           <span className="mb-1 text-xs tracking-[0.2em] text-sand/50 uppercase">{t.footer.shop}</span>
-          {categories.map((c) => (
+          {activeCategories.map((c) => (
             <Link key={c.slug} href={href(lang, `/shop/${c.slug}`)} className={link}>{lang === "ar" ? CATEGORY_AR_PLURAL[c.slug] : c.name}</Link>
           ))}
           <Link href={href(lang, "/customize")} className={link}>{t.nav.customize}</Link>

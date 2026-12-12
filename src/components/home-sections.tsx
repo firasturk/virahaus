@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { categories, getProduct, products } from "@/data/products";
+import { activeCategories, getProduct, products } from "@/data/products";
 import { CATEGORY_AR_PLURAL } from "@/data/products-extra";
 import { whatsappUrl, WHATSAPP_DISPLAY } from "@/lib/contact";
 import { DICT, href } from "@/lib/dict";
@@ -58,8 +58,8 @@ export function CategoriesSection({ lang }: { lang: Lang }) {
     <section id="collections" className={`${section} bg-sand`}>
       <div className={wrap}>
         <SectionHead kicker={t.kicker} title={t.title} action={<Link href={href(lang, "/shop")} className={btnLine}>{t.shopAll}<Arrow /></Link>} />
-        <div className="-mx-5 mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-2 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-3 md:overflow-visible md:px-0 md:pb-0">
-          {categories.map((c, i) => {
+        <div className={`-mx-5 mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-2 [scrollbar-width:none] md:mx-0 md:grid ${activeCategories.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"} md:overflow-visible md:px-0 md:pb-0`}>
+          {activeCategories.map((c, i) => {
             const count = products.filter((p) => p.category === c.slug).length;
             const name = lang === "ar" ? CATEGORY_AR_PLURAL[c.slug] : c.name;
             const blurb = lang === "ar" ? CATEGORY_BLURB_AR[c.slug] : c.blurb;
@@ -73,7 +73,7 @@ export function CategoriesSection({ lang }: { lang: Lang }) {
                   <div className="absolute inset-0 bg-gradient-to-t from-ink/75 via-ink/5 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6 text-white">
                     <div className="min-w-0">
-                      <p className="text-xs text-white/70">{num(count, lang)} {t.pieces}</p>
+                      <p className="text-xs text-white/70">{num(count, lang)} {count === 1 ? (lang === "ar" ? "قطعة" : "piece") : t.pieces}</p>
                       <p className="display mt-2 text-[1.9rem]">{name}</p>
                       <p className="mt-1 max-w-[17rem] text-sm leading-snug text-white/80">{blurb}</p>
                     </div>
@@ -96,7 +96,7 @@ export const CATEGORY_BLURB_AR: Record<string, string> = {
 };
 
 /* ---------- Ready to gift ---------- */
-const BESTSELLERS = ["ember-jar", "cascade-vessel", "caladium", "begonia-maculata"];
+const BESTSELLERS = ["begonia-maculata-pink", "begonia-botanicaz-13", "queen-anthurium", "begonia-furia"];
 
 export function BestsellersSection({ lang }: { lang: Lang }) {
   const t = DICT[lang].bestsellers;

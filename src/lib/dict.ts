@@ -31,7 +31,7 @@ const en = {
     { title: "Pay on delivery", text: "Cash, CliQ or card. Nothing up front." },
   ],
 
-  categories: { kicker: "Shop by world", title: "Three ways to keep something alive.", pieces: "pieces", shopAll: "Shop all" },
+  categories: { kicker: "Shop by world", title: "Living worlds, made by hand.", pieces: "pieces", shopAll: "Shop all" },
 
   bestsellers: { kicker: "Ready to gift", title: "On the shelf, ready today.", lede: "Jars and plants we can deliver as soon as you order.", shopAll: "See the whole shop" },
 
@@ -249,7 +249,7 @@ const ar: Dict = {
     { title: "الدفع عند الاستلام", text: "كاش أو كليك أو بطاقة. ما بتدفع إشي قبل ما توصلك." },
   ],
 
-  categories: { kicker: "تسوّق حسب النوع", title: "ثلاث طرق تخلّي إشي عايش عندك.", pieces: "قطع", shopAll: "شوف الكل" },
+  categories: { kicker: "تسوّق حسب النوع", title: "عوالم حيّة، معمولة باليد.", pieces: "قطع", shopAll: "شوف الكل" },
 
   bestsellers: { kicker: "جاهزة للهدية", title: "على الرف، وجاهزة اليوم.", lede: "جرار ونباتات بتوصلك أول ما تطلب.", shopAll: "شوف كل المتجر" },
 

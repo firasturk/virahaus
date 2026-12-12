@@ -4,7 +4,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { useState, useSyncExternalStore } from "react";
 
-import { categories, isPreorder, products, type CategorySlug } from "@/data/products";
+import { activeCategories, categories, isPreorder, products, type CategorySlug } from "@/data/products";
 import { CATEGORY_AR_PLURAL } from "@/data/products-extra";
 import { DICT, href } from "@/lib/dict";
 import type { Lang } from "@/lib/i18n";
@@ -49,7 +49,7 @@ export default function ShopPage({ lang, category }: { lang: Lang; category?: Ca
 
   const tabs: { label: string; to: string; on: boolean }[] = [
     { label: t.all, to: "/shop", on: !category },
-    ...categories.map((c) => ({ label: ar ? CATEGORY_AR_PLURAL[c.slug] : c.name, to: `/shop/${c.slug}`, on: c.slug === category })),
+    ...activeCategories.map((c) => ({ label: ar ? CATEGORY_AR_PLURAL[c.slug] : c.name, to: `/shop/${c.slug}`, on: c.slug === category })),
   ];
   const chip = (on: boolean) => `shrink-0 rounded-full border px-4 py-2 text-sm transition ${on ? "border-ink bg-ink text-white" : "border-ink/20 bg-white hover:border-ink/60"}`;
 

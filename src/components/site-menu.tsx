@@ -4,7 +4,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useSyncExternalStore, type ReactNode } from "react";
 
-import { categories } from "@/data/products";
+import { activeCategories } from "@/data/products";
 import { CATEGORY_AR_PLURAL } from "@/data/products-extra";
 import { WHATSAPP_DISPLAY, whatsappUrl } from "@/lib/contact";
 import { XC } from "@/lib/extras-copy";
@@ -33,7 +33,7 @@ export function MenuOverlay({ lang = "en" }: { lang?: Lang }) {
   const links = [
     { label: t.nav.home, to: "/" },
     { label: t.nav.shop, to: "/shop" },
-    ...categories.map((c) => ({ label: lang === "ar" ? CATEGORY_AR_PLURAL[c.slug] : c.name, to: `/shop/${c.slug}` })),
+    ...activeCategories.map((c) => ({ label: lang === "ar" ? CATEGORY_AR_PLURAL[c.slug] : c.name, to: `/shop/${c.slug}` })),
     { label: t.nav.customize, to: "/customize" },
     { label: XC[lang].nav.corporate, to: "/corporate" },
     { label: XC[lang].nav.giftCard, to: "/gift-card" },
